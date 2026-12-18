@@ -1,0 +1,48 @@
+A Machine Learning project using Logistic Regression to detect fraudulent credit and debit card transactions through data preprocessing, exploratory data analysis, model training, and performance evaluation using Python and Google Colab.
+
+# Credit/Debit Card Fraud Detection Using Logistic Regression
+
+## Project Overview
+This project focuses on identifying fraudulent credit and debit card transactions using **Logistic Regression**, a supervised machine learning classification algorithm. The model analyzes transaction-related factors to predict whether a transaction is genuine or fraudulent.
+
+## Objectives
+- Identify potentially fraudulent financial transactions.
+- Perform data cleaning and preprocessing.
+- Explore transaction patterns through data visualization.
+- Build a Logistic Regression classification model.
+- Evaluate model performance using various classification metrics.
+
+## Tools & Technologies
+- Python
+- Google Colab
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
+- Excel
+
+## Dataset Information
+- Dataset: `debottam_logistic_regression.xlsx`
+- Target Variable: `is_fraud`
+- Problem Type: Binary Classification
+- Algorithm: Logistic Regression
+
+## Methodology
+1. Dataset collection and loading.
+2. Data cleaning and preprocessing.
+3. Exploratory Data Analysis (EDA).
+4. Feature selection and encoding.
+5. Training and testing data splitting.
+6. Logistic Regression model development.
+7. Fraud prediction.
+8. Model evaluation using Accuracy, Precision, Recall, F1-score and ROC-AUC.
+9. Confusion Matrix and ROC Curve visualization.
+
+## Expected Outcome
+The project aims to develop a classification model that can distinguish between fraudulent and legitimate transactions and demonstrate how machine learning can support financial fraud detection and transaction monitoring.
+
+## Author
+**Debottam Bose**
+
+Roll Number: 25277040087
